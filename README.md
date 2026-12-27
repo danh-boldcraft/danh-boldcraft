@@ -2,6 +2,8 @@
 
 I'm the founder of [AutoKeepsake](https://autokeepsake.com), where we make personalized group gifts that are ready to order in minutes.
 
+Before this I was CTO of Conduit (Techstars '24) and a tools engineer at Bungie.
+
 ## What I built
 
 You give AutoKeepsake a group: the guests at an event, a fantasy football league, or employees at your business, with your logo. It designs products for each person, shows you every one before you pay, and ships them.
